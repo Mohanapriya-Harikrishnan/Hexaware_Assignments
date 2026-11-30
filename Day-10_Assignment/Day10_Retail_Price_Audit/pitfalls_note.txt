@@ -1,0 +1,60 @@
+DAY 10 - TRIGGERS
+Set 1 - Retail Price Change Audit
+MySQL 8.4 LTS
+
+1. Purpose
+The retailer needs to track price changes and prevent selling prices
+from falling below cost. Triggers enforce these rules automatically.
+
+2. BEFORE and AFTER triggers
+The BEFORE UPDATE trigger checks the proposed selling price against
+NEW.cost. If it is below cost, SIGNAL SQLSTATE '45000' stops the update.
+The AFTER UPDATE trigger inserts an audit record only when the price
+actually changes. OLD.price is the previous price and NEW.price is the
+updated price. USER() records the session login identity, rather than
+the trigger definer returned by CURRENT_USER() inside a trigger.
+The timestamp records when the audit entry was created.
+
+3. Row-level execution
+MySQL triggers run FOR EACH ROW, not once per statement. Updating two
+products with one statement invokes each update trigger twice if both
+rows are processed successfully. Two price changes create two audit
+records. An unchanged price creates no audit record. With InnoDB, a
+failed multi-row statement rolls back its changes and audit inserts.
+
+4. Expected test evidence
+Test                         Expected result
+Single-row update            101: 55.00 -> 60.00; 1 audit row
+Multi-row update             102: 35.00 -> 40.00
+                             103: 30.00 -> 35.00; 3 total audit rows
+Unchanged price              3 total audit rows
+Invalid single-row update    SQLSTATE 45000; 101 remains 60.00
+Invalid multi-row update     104 remains 45.00; 105 remains 130.00
+                             3 total audit rows
+Trigger listing              BEFORE UPDATE and AFTER UPDATE triggers
+
+5. Risks of triggers
+Hidden logic: A developer may update a product without knowing that
+an audit record is automatically inserted. This makes debugging harder.
+Cascading effects: A trigger that writes to another table may activate
+another trigger, increasing execution time and causing unexpected side
+effects. MySQL also restricts recursive and conflicting table updates.
+
+6. When application code is better
+Sending a price-change email or calling an external notification API
+is better handled by application code, ideally after commit through a
+reliable queue or outbox. This supports retries and avoids slowing down
+the database transaction. Database price validation should still remain.
+
+7. Audit integrity and limitations
+The audit table is append-only by design of the trigger, but this alone
+is not tamper-evident. In production, restrict application accounts to
+necessary product permissions and deny direct audit writes, deletes,
+updates and schema changes. Use a restricted trigger definer with audit
+insert permission. For genuine tamper evidence, export audit events to
+an independently controlled immutable or cryptographically verifiable
+log. Privileged database administrators can otherwise alter history.
+USER() identifies the database session, not necessarily the individual
+employee when a shared application login is used. Rolled-back updates
+are not retained in this transactional audit. The table CHECK constraint
+also prevents below-cost inserts. The audit covers price updates only.
