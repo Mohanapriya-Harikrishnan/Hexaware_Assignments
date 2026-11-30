@@ -1,0 +1,17 @@
+HOSPITAL BILL SUMMARY (INR)
+ID     Patient    Doctor       Type             Amount
+V101   Anu        Dr. Ravi     OUTPATIENT       800.00
+V102   Kumar      Dr. Meena    INPATIENT       8500.00
+V103   Priya      Dr. Arun     EMERGENCY       3000.00
+V104   Divya      Dr. Ravi     OUTPATIENT      1000.00
+V105   Rahul      Dr. Meena    INPATIENT       8000.00
+V106   Neha       Dr. Arun     EMERGENCY       3000.00
+Grand total: 24300.00
+
+DEPARTMENT-WISE MONTHLY TOTALS (INR)
+Department           January     February
+General               800.00      1000.00
+Cardiology           8500.00      8000.00
+Emergency            3000.00      3000.00
+
+V101 with 10% discount: 720.00
