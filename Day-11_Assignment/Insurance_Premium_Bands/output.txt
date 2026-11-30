@@ -1,0 +1,8 @@
+Arun | BMI: 21.22 | Normal | Base: 5000.00 | Premium: 5000.00 INR
+Priya | BMI: 16.61 | Underweight | Base: 7000.00 | Premium: 9100.00 INR
+Ravi | BMI: 27.68 | Overweight | Base: 8000.00 | Premium: 9200.00 INR
+Meena | BMI: 33.06 | Obese | Base: 10000.00 | Premium: 14500.00 INR
+Kumar | BMI: 22.86 | Normal | Base: 12000.00 | Premium: 12000.00 INR
+Divya | BMI: 27.55 | Overweight | Base: 15000.00 | Premium: 20250.00 INR
+Anu | BMI: 21.48 | Normal | Base: 15000.00 | Premium: 15000.00 INR
+Raj | Ineligible - batch stopped
