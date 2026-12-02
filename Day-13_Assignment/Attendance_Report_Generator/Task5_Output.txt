@@ -1,0 +1,6 @@
+Original String: Attendance
+New String: Attendance Report
+StringBuilder: Attendance Report
+StringBuffer expected length: 2000
+StringBuffer actual length: 2000
+Shared StringBuilder is unsafe without synchronization.

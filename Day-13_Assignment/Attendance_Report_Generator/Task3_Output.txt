@@ -1,0 +1,8 @@
+Valid: L101 | Asha | 2024-03-01 | P
+Valid: L102 | Ravi | 2024-03-01 | A
+Malformed: L103|Priya|2024-02-30|P -> Invalid date
+Malformed: L104|John|2024-03-01|X -> Invalid status
+Malformed: L105|Meena|2024-03-01 -> Expected four fields
+Malformed: L106||2024-03-01|P -> Name is empty
+Malformed: 101|Sam|2024-03-01|P -> Invalid learner ID
+Malformed: L107|Anu|2024-03-01| -> Invalid status

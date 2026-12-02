@@ -1,0 +1,6 @@
+Same learner: true
+Same hash code: true
+Days present: 18
+Java sessions: 20
+Learner map size: 1
+Updated attendance: 19

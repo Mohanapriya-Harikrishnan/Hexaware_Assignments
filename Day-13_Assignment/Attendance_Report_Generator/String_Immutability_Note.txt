@@ -1,0 +1,11 @@
+ATTENDANCE REPORT GENERATOR - NOTES
+
+Task 1: Learner identity is based on learner ID and Course identity on course code. Equal keys must have equal hash codes. The identity fields are final so they cannot change after insertion into a HashMap.
+Task 2: format aligns columns and prints percentages to two decimal places; repeat creates separators; strip removes surrounding whitespace; substring extracts the numeric ID and can shorten names; join combines strings.
+Task 3: split("\\|", -1) separates pipe-delimited fields and preserves trailing empty fields. This example accepts IDs starting with L followed by digits, nonblank names, valid ISO dates and P/A statuses.
+Task 4: Records have private final component fields and accessor methods, but no setters. All component types used here (String and LocalDate) are immutable. Records are generally only shallowly immutable. To change a status, create a new record. Uncomment either invalid statement in Task4.java separately to see a compilation error, then comment it again.
+
+Task 5: String immutability and thread safety
+String: immutable; operations such as concat return a new string rather than modifying the original. String values can safely be shared across threads, but updating a shared reference still needs coordination.
+StringBuilder: mutable, not synchronized; useful for building reports in a single thread. Sharing one builder across threads without synchronization can lose updates or cause errors.
+StringBuffer: mutable; individual operations such as append are synchronized. In Task5, two threads each append 1000 characters to the same buffer. After both threads finish, its length is 2000. Compound operations may still require external synchronization.

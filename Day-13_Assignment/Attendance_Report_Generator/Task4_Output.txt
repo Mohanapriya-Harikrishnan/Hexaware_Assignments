@@ -1,0 +1,4 @@
+Original: AttendanceRecord[learnerId=L101, name=Asha, date=2024-03-01, status=P]
+Status: P
+New record: AttendanceRecord[learnerId=L101, name=Asha, date=2024-03-01, status=A]
+Original status remains: P
