@@ -1,0 +1,10 @@
+Natural order (name):
+Asha
+Kavi
+Priya
+Ram
+Final roster:
+Java 95 Kavi
+Java 85 Asha
+Java 85 Priya
+SQL 90 Ram

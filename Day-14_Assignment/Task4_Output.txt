@@ -1,0 +1,5 @@
+Ram 95
+Asha 85
+Priya 85
+Course capacity: 50
+Online capacity: 90

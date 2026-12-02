@@ -1,0 +1,6 @@
+Sorted scores: [70, 80, 85, 95]
+Index of 85: 2
+Sorted names: [Asha, Priya, Ram]
+Reversed names: [Ram, Priya, Asha]
+Read-only roster: [Ram, Priya, Asha]
+Cannot modify the read-only roster
