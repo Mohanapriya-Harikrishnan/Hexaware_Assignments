@@ -1,0 +1,20 @@
+Invoice: 2026-11-04 | Due: 2026-12-04
+Term: P1M | As of: 2026-12-04
+Overdue days: 0
+
+Invoice: 2026-11-04 | Due: 2026-12-04
+Term: P1M | As of: 2026-12-03
+Overdue days: 0
+
+Invoice: 2026-11-04 | Due: 2026-12-04
+Term: P1M | As of: 2026-12-09
+Overdue days: 5
+
+Invoice: 2024-01-31 | Due: 2024-03-01
+Term: P1M1D | As of: 2024-03-02
+Overdue days: 1
+
+Invoice: 2026-12-15 | Due: 2027-01-14
+Term: P30D | As of: 2027-01-15
+Overdue days: 1
+
