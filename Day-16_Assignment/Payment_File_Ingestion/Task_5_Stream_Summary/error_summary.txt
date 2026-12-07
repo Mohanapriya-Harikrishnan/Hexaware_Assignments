@@ -1,0 +1,6 @@
+ERROR SUMMARY
+Total rows: 200
+Successful: 180
+Failed: 20
+Failures by type: {InvalidAmountException=10, NumberFormatException=10}
+Valid amount by payment mode: {CARD=632700, NET_BANKING=526800, UPI=640000}

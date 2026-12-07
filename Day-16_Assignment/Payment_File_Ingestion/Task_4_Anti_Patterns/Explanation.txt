@@ -1,0 +1,6 @@
+Original illustrative snippet (not supplied in question):
+try { Integer.parseInt("abc"); } catch (NumberFormatException e) {}
+try { Files.readString(Path.of("missing.csv")); } catch (Exception e) {}
+
+Fix 1: Report the parsing error instead of silently ignoring it.
+Fix 2: Catch IOException specifically for file operations, so unrelated programming errors are not hidden.

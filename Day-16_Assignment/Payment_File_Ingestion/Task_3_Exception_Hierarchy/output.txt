@@ -1,0 +1,3 @@
+Validation: Invalid payment
+Reconciliation: Settlement mismatch
+Payment: Payment processing failed

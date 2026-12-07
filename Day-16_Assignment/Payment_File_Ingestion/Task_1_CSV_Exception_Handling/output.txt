@@ -1,0 +1,21 @@
+Row 16: InvalidAmountException: Invalid amount: -50 | Cause: java.lang.IllegalArgumentException: Amount must be positive
+Row 21: InvalidAmountException: Invalid amount: abc | Cause: java.lang.NumberFormatException: Character a is neither a decimal digit number, decimal point, nor "e" notation exponential mark.
+Row 31: InvalidAmountException: Invalid amount: -50 | Cause: java.lang.IllegalArgumentException: Amount must be positive
+Row 41: InvalidAmountException: Invalid amount: abc | Cause: java.lang.NumberFormatException: Character a is neither a decimal digit number, decimal point, nor "e" notation exponential mark.
+Row 46: InvalidAmountException: Invalid amount: -50 | Cause: java.lang.IllegalArgumentException: Amount must be positive
+Row 61: InvalidAmountException: Invalid amount: abc | Cause: java.lang.NumberFormatException: Character a is neither a decimal digit number, decimal point, nor "e" notation exponential mark.
+Row 76: InvalidAmountException: Invalid amount: -50 | Cause: java.lang.IllegalArgumentException: Amount must be positive
+Row 81: InvalidAmountException: Invalid amount: abc | Cause: java.lang.NumberFormatException: Character a is neither a decimal digit number, decimal point, nor "e" notation exponential mark.
+Row 91: InvalidAmountException: Invalid amount: -50 | Cause: java.lang.IllegalArgumentException: Amount must be positive
+Row 101: InvalidAmountException: Invalid amount: abc | Cause: java.lang.NumberFormatException: Character a is neither a decimal digit number, decimal point, nor "e" notation exponential mark.
+Row 106: InvalidAmountException: Invalid amount: -50 | Cause: java.lang.IllegalArgumentException: Amount must be positive
+Row 121: InvalidAmountException: Invalid amount: abc | Cause: java.lang.NumberFormatException: Character a is neither a decimal digit number, decimal point, nor "e" notation exponential mark.
+Row 136: InvalidAmountException: Invalid amount: -50 | Cause: java.lang.IllegalArgumentException: Amount must be positive
+Row 141: InvalidAmountException: Invalid amount: abc | Cause: java.lang.NumberFormatException: Character a is neither a decimal digit number, decimal point, nor "e" notation exponential mark.
+Row 151: InvalidAmountException: Invalid amount: -50 | Cause: java.lang.IllegalArgumentException: Amount must be positive
+Row 161: InvalidAmountException: Invalid amount: abc | Cause: java.lang.NumberFormatException: Character a is neither a decimal digit number, decimal point, nor "e" notation exponential mark.
+Row 166: InvalidAmountException: Invalid amount: -50 | Cause: java.lang.IllegalArgumentException: Amount must be positive
+Row 181: InvalidAmountException: Invalid amount: abc | Cause: java.lang.NumberFormatException: Character a is neither a decimal digit number, decimal point, nor "e" notation exponential mark.
+Row 196: InvalidAmountException: Invalid amount: -50 | Cause: java.lang.IllegalArgumentException: Amount must be positive
+Row 201: InvalidAmountException: Invalid amount: abc | Cause: java.lang.NumberFormatException: Character a is neither a decimal digit number, decimal point, nor "e" notation exponential mark.
+Successful: 180 | Failed: 20

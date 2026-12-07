@@ -1,0 +1,21 @@
+row,payment_id,error_type,cause
+16,P015,IllegalArgumentException,Invalid amount: -50
+21,P020,NumberFormatException,Invalid amount: abc
+31,P030,IllegalArgumentException,Invalid amount: -50
+41,P040,NumberFormatException,Invalid amount: abc
+46,P045,IllegalArgumentException,Invalid amount: -50
+61,P060,NumberFormatException,Invalid amount: abc
+76,P075,IllegalArgumentException,Invalid amount: -50
+81,P080,NumberFormatException,Invalid amount: abc
+91,P090,IllegalArgumentException,Invalid amount: -50
+101,P100,NumberFormatException,Invalid amount: abc
+106,P105,IllegalArgumentException,Invalid amount: -50
+121,P120,NumberFormatException,Invalid amount: abc
+136,P135,IllegalArgumentException,Invalid amount: -50
+141,P140,NumberFormatException,Invalid amount: abc
+151,P150,IllegalArgumentException,Invalid amount: -50
+161,P160,NumberFormatException,Invalid amount: abc
+166,P165,IllegalArgumentException,Invalid amount: -50
+181,P180,NumberFormatException,Invalid amount: abc
+196,P195,IllegalArgumentException,Invalid amount: -50
+201,P200,NumberFormatException,Invalid amount: abc
