@@ -1,0 +1,4 @@
+Expected: 6000
+Unsafe: 8000
+Synchronized: 6000
+AtomicLong: 6000

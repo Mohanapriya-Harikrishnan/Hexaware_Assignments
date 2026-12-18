@@ -1,0 +1,9 @@
+EXPECTED OUTPUT ONLY — run App against MySQL to obtain actual evidence.
+Before failed transfer: 10000.00, 5000.00
+Rejected: Receiver missing
+JDBC rollback verified: 10000.00, 5000.00
+Business exception: Receiver missing
+Procedure rollback verified
+Concurrent transfers verified: 8800.00, 6200.00
+Database lookup: 101 (once for shared cache)
+Total before and after: 15000.00
