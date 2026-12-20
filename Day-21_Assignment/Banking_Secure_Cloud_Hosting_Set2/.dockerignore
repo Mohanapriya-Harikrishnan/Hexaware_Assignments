@@ -1,0 +1,14 @@
+.git
+.gitignore
+target
+.idea
+.vscode
+*.iml
+.env
+.env.*
+secrets/
+*.pem
+*.key
+*.p12
+*.jks
+.DS_Store
